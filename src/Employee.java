@@ -1,12 +1,20 @@
 public class Employee {
-    String name;
-    int age;
-    Employee(String name,int age){
-        this.name=name;
-        this.age=age;
+    private String name;
+    private int age;
+
+    public void getName(){
+        System.out.println("name for employee is"+name);
     }
 
-    void getInformation(){
-        System.out.println("Employee name is "+name+"age is"+age);
+    public void setName(String name){
+        this.name=name;
+    }
+
+    public void getAge(){
+        System.out.println("age for employee is"+age);
+    }
+
+    public void setAge(int age){
+        this.age=age;
     }
 }
